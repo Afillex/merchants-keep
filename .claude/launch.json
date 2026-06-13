@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Merchant's Keep (Build & Run)",
+      "runtimeExecutable": "make",
+      "runtimeArgs": ["run"],
+      "port": null
+    },
+    {
+      "name": "Merchant's Keep (Build Only)",
+      "runtimeExecutable": "make",
+      "runtimeArgs": ["all"],
+      "port": null
+    },
+    {
+      "name": "Merchant's Keep (Clean Build)",
+      "runtimeExecutable": "make",
+      "runtimeArgs": ["clean", "all"],
+      "port": null
+    }
+  ]
+}

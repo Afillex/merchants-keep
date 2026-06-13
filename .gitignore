@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+*.o
+*.a
+merchants_keep
+
+# Save files
+*.sav
+
+# OS / editor
+.DS_Store
+**/.DS_Store
+
+# AI assistant instructions (not part of the product)
+CLAUDE.md
+GEMINI.md
